@@ -1,0 +1,39 @@
+# Daftar Asset Web Ibukota Dunia
+# Dibaca otomatis dari file lib/carousel_ibukota.dart
+
+ibukota:
+  - kota: "Jakarta"
+    negara: "Indonesia"
+    ikon: "Monumen Nasional (Monas)"
+    gambar: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Monas_%28monumen_nasional%29_di_Jakarta.jpg/1280px-Monas_%28monumen_nasional%29_di_Jakarta.jpg"
+    deskripsi: "Ibukota Indonesia yang dinamis dengan ikon Monumen Nasional (Monas) di pusat Lapangan Merdeka."
+
+  - kota: "Tokyo"
+    negara: "Jepang"
+    ikon: "Tokyo Tower"
+    gambar: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tokyo_Tower_at_night_3.JPG/1280px-Tokyo_Tower_at_night_3.JPG"
+    deskripsi: "Ibukota Jepang yang memadukan menara ikonik Tokyo Tower dengan gedung pencakar langit modern."
+
+  - kota: "Paris"
+    negara: "Prancis"
+    ikon: "Menara Eiffel"
+    gambar: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Tour_Eiffel_sunset.jpg/1280px-Tour_Eiffel_sunset.jpg"
+    deskripsi: "Ibukota Prancis yang dijuluki Kota Cahaya dengan Menara Eiffel megah saat matahari terbenam."
+
+  - kota: "London"
+    negara: "Inggris"
+    ikon: "Big Ben & Istana Westminster"
+    gambar: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Westminster_and_big_ben.jpg/1280px-Westminster_and_big_ben.jpg"
+    deskripsi: "Ibukota Britania Raya yang terkenal dengan menara jam Big Ben dan Istana Westminster di tepi Sungai Thames."
+
+  - kota: "Seoul"
+    negara: "Korea Selatan"
+    ikon: "N Seoul Tower"
+    gambar: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/N_Seoul_Tower_%2822574508070%29.jpg/1280px-N_Seoul_Tower_%2822574508070%29.jpg"
+    deskripsi: "Ibukota Korea Selatan dengan menara observasi N Seoul Tower di puncak Gunung Namsan."
+
+  - kota: "Roma"
+    negara: "Italia"
+    ikon: "Colosseum"
+    gambar: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Colosseum_at_sunset-Rome.JPG/1280px-Colosseum_at_sunset-Rome.JPG"
+    deskripsi: "Ibukota Italia yang dijuluki Kota Abadi dengan amfiteater bersejarah Colosseum."
